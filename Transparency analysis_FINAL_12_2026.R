@@ -666,7 +666,7 @@ make_gt(table_data, "Data sharing") %>%
 # It reads this file, so the figures always use the same final categories,
 # levels and manual decisions as the tables in this script.
 
-saveRDS(df, "transparency_final_data.rds")
+saveRDS(df, "Transparency analysis_FINAL_12_2026.rds")
 
 # --- Save all tables in one Word document ---
 #change the path name, so we don't overwrite previous data
