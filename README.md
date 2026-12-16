@@ -6,8 +6,8 @@ There is a script for:
 
 1. Eligibility Screening: Model_performance_eligibility_screening_FINAL
 2. Data extraction across transparency domains: Model_performance_Data_extraction_tagged_and_not_tagged_FINAL
-3. Figures from analysis of model performance: Figures from analyses_FINAL
-4. Transparency assessment of from data extracted with validated prompts: Transparency analysis_FINAL
+3. Figures from analysis of model performance: Figures from analyses_FINAL_12_2026
+4. Transparency assessment of from data extracted with validated prompts: Transparency analysis_FINAL_12_2026
 
 Furthermore, there is uploaded raw data from:
 
